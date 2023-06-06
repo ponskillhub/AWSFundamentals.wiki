@@ -60,6 +60,6 @@ Security groups are stateful firewalls.
 
 ![](https://github.com/ponskillhub/AWSFundamentals/blob/main/img/securitygroups2.png)
 
+### Security groups vs NCLs
 
-
-
+![](https://github.com/ponskillhub/AWSFundamentals/blob/main/img/securitygroupsVSNCLS.png)
