@@ -6,4 +6,39 @@
 Identity and Access Management
 
 Principle - is a person or an application that can make a request for an action or operation on an AWS resource
+
+Identity based policy, Resource Based policy
 ```
+
+### Create IAM user and Group
+#### Administrator Access
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "*",
+            "Resource": "*"
+        }
+    ]
+}
+Means all actions on all resources are allowed
+```
+
+### VPC - Virtual Private Cloud
+
+```
+you can create a VPC inside a Region
+Inside VPC there can be public subnets and private subnets
+
+Some service has only public ip address/endpoints ex) DynamoDB, s3
+```
+
+### create a custom VPC
+
+```
+every region will have a default VPC
+```
+
+
