@@ -63,3 +63,13 @@ Security groups are stateful firewalls.
 ### Security groups vs NCLs
 
 ![](https://github.com/ponskillhub/AWSFundamentals/blob/main/img/securitygroupsVSNCLS.png)
+
+### AWS cli - configure
+
+```
+root@e786c7954cce:/# aws configure
+AWS Access Key ID [None]: AKIA6KQJWQPQQIRKZXYE
+AWS Secret Access Key [None]: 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
+Default region name [None]: us-east-1
+Default output format [None]:
+```
